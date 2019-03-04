@@ -40,7 +40,7 @@ TUL Cob Stage => Airflow Stage Overlaps:
       - restart partial updates to solr staging index;
       - turn on replication;
       - message that replication is done & you can deploy clients of solr to use updated solr index + schema (where does this happens?).
-    - solrcloud setup:
+  - solrcloud setup:
       - create new solrcloud collection named after traject config release / version
       - perform full index (with updated mappings / traject configs) => airflow needs to know where to point to (consumer); always check for new traject configs (default) or traject config version indicated by envvar in airflow?; 
       - start partial updates to solr staging index;
