@@ -3,7 +3,7 @@
 Jobs scheduled on periodic basis - not 
 Reach out to data sources, extraxt them from current place, transform, load 
 
-* OAI Harvest - Series of python scripts, sometimes call out to other scripts.
+*OAI Harvest* - Series of python scripts, sometimes call out to other scripts.
 
 * Date of last harvest is maintain in Airflow
 * Sickle (python lib) does the OAI harvesting
@@ -22,7 +22,8 @@ Reach out to data sources, extraxt them from current place, transform, load
   * update last harvest date
   * turn solr replication back on
 
-
+ 
+*Broader Questions*
 ? Infrastructure where this runs
 ? What does airflow-qa point to? solrcloud-qa?
 
@@ -31,7 +32,7 @@ Reach out to data sources, extraxt them from current place, transform, load
 * stage (CD on merge to release-candidate)
 * prod (CD on release)
 
-? How do we deploy this?
+? How do we deploy Airflow?
   - Terraform building the box
   - ansible adds airflow and known dags
   - circle_ci/travis handles CD to stage based on tags
