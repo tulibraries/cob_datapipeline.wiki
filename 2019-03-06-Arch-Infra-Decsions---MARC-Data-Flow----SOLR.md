@@ -25,8 +25,14 @@ Reach out to data sources, extraxt them from current place, transform, load
 
 ? Infrastructure where this runs
 ? What does airflow-qa point to? solrcloud-qa?
-
+? 3 tier system environment
+* qa
 ? How do we deploy this?
+  - Terraform building the box
+  - ansible adds airflow and known dags
+  - circle_ci/travis handles CD to stage based on tags
+What happens when a single record fails
+? What happens when Alma OAI fails
 ? Solr changes?
 ? Just one aspect of pulling marc from Alma
 ? need to use our patched traject
@@ -36,9 +42,8 @@ Reach out to data sources, extraxt them from current place, transform, load
 ? RVM / bundler stuff seems like it should be handle Ansible?
 ? When should we commit? Soounds like At the end of it all?
 ? What does notification look like
-
- 
 ? Is a separate repo for each dag what we actually need?
+? 
 
 
   
