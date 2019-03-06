@@ -25,13 +25,18 @@ Reach out to data sources, extraxt them from current place, transform, load
 
 ? Infrastructure where this runs
 ? What does airflow-qa point to? solrcloud-qa?
-? 3 tier system environment
-* qa
+
+3 tier system environment
+* qa (CD on merge to master)
+* stage (CD on merge to release-candidate)
+* prod (CD on release)
+
 ? How do we deploy this?
   - Terraform building the box
   - ansible adds airflow and known dags
   - circle_ci/travis handles CD to stage based on tags
-What happens when a single record fails
+
+? What happens when a single record fails
 ? What happens when Alma OAI fails
 ? Solr changes?
 ? Just one aspect of pulling marc from Alma
